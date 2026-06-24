@@ -1,0 +1,9 @@
+pip install streamlit
+pip install tensorflow
+pip install numpy
+pip install pandas
+pip install pillow
+pip install matplotlib
+pip install scikit-learn
+
+streamlit run app.py
